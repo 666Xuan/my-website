@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8" />
+  <title>🍟🍗快餐(Fast Food)🍗🍟</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+<header>
+  <h1 id="title">我的网站</h1>
+  <button onclick="toggleLang()">切换语言 / Switch Language</button>
+  <nav>
+    <a href="index.html"><span id="home">首页</span></a>
+    <a href="menu.html"><span id="menu">菜单</span></a>
+    <a href="about.html"><span id="about">关于</span></a>
+    <a href="contact.html"><span id="contact">联系</span></a>
+  </nav>
+</header>
+<main>
+  <h2 id="category-title">🍟🍗快餐🍗🍟</h2>
+  <p id="description">这里是有关快餐网站的介绍。</p>
+  <ul>
+    <a href="https://kfc.com.my"><span id="pizza">肯德基</span></a>
+    <a href="https://www.mcdonalds.com.my"><span id="hamburger">麦当劳</span></a>
+    <a href="https://www.4fingers.com.my"><span id="4fingers">四指炸鸡</span></a>
+    <a href="https://marrybrown.com"><span id="marrybrown">玛利朗</span></a>
+  </ul>
+</main>
+<footer>
+  <p id="footerText">© 2025 我的菜单网站</p>
+</footer>
+
+<script>
+let isChinese = true;
+
+const elements = {
+  title: document.getElementById('title'),
+  home: document.getElementById('home'),
+  menu: document.getElementById('menu'),
+  about: document.getElementById('about'),
+  contact: document.getElementById('contact'),
+  description: document.getElementById('description'),
+  categoryTitle: document.getElementById('category-title'),
+  pizza: document.getElementById('pizza'),
+  hamburger: document.getElementById('hamburger'),
+  '4fingers': document.getElementById('4fingers'),
+  marrybrown: document.getElementById('marrybrown'),
+  footerText: document.getElementById('footerText')
+};
+
+const content = {
+  zh: {
+    title: "我的网站",
+    home: "首页",
+    menu: "菜单",
+    about: "关于",
+    contact: "联系",
+    description: "这里是有关快餐网站的介绍。",
+    categoryTitle: "🍟🍗快餐🍗🍟",
+    pizza: "肯德基",
+    hamburger: "麦当劳",
+    "4fingers": "四指炸鸡",
+    marrybrown: "玛利朗",
+    footerText: "© 2025 我的菜单网站"
+  },
+  en: {
+    title: "My Website",
+    home: "Index",
+    menu: "Menu",
+    about: "About",
+    contact: "Contact",
+    description: "Here is an introduction to the Fast Food website.",
+    categoryTitle: "🍟🍗Fast Food🍗🍟",
+    pizza: "KFC",
+    hamburger: "Mcdonald",
+    "4fingers": "4 Fingers",
+    marrybrown: "Marrybrown",
+    footerText: "© 2025 My Menu Website"
+  }
+};
+
+function toggleLang() {
+  console.log('切换前, isChinese:', isChinese);
+  console.log('元素对象:', elements);
+  console.log('内容:', content);
+  if (isChinese) {
+    console.log('切换到英文');
+    elements.title.textContent = content.en.title;
+    elements.home.textContent = content.en.home;
+    elements.menu.textContent = content.en.menu;
+    elements.about.textContent = content.en.about;
+    elements.contact.textContent = content.en.contact;
+    elements.description.textContent = content.en.description;
+    elements.categoryTitle.textContent = content.en.categoryTitle;
+    elements.pizza.textContent = content.en.pizza;
+    elements.hamburger.textContent = content.en.hamburger;
+    elements['4fingers'].textContent = content.en['4fingers'];
+    elements.marrybrown.textContent = content.en.marrybrown;
+    elements.footerText.textContent = content.en.footerText;
+    isChinese = false;
+  } else {
+    console.log('切换到中文');
+    elements.title.textContent = content.zh.title;
+    elements.home.textContent = content.zh.home;
+    elements.menu.textContent = content.zh.menu;
+    elements.about.textContent = content.zh.about;
+    elements.contact.textContent = content.zh.contact;
+    elements.description.textContent = content.zh.description;
+    elements.categoryTitle.textContent = content.zh.categoryTitle;
+    elements.pizza.textContent = content.zh.pizza;
+    elements.hamburger.textContent = content.zh.hamburger;
+    elements['4fingers'].textContent = content.zh['4fingers'];
+    elements.marrybrown.textContent = content.zh.marrybrown;
+    elements.footerText.textContent = content.zh.footerText;
+    isChinese = true;
+  }
+}
+</script>
+</body>
+</html>

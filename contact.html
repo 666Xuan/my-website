@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <title>联系(Contact)</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+  <header>
+    <h1 id="title">我的网站</h1>
+    <button onclick="toggleLang()">切换语言 / Switch Language</button>
+    <nav>
+      <a href="index.html"><span id="home">首页</span></a>
+      <a href="menu.html"><span id="menu">菜单</span></a>
+      <a href="about.html"><span id="about">关于</span></a>
+      <a href="contact.html"><span id="contact">联系</span></a>
+    </nav>
+  </header>
+  <main>
+    <h2 id="category-title">联系我们</h2>
+    <p id="description">你可以通过以下方式找到我们：</p>
+    <ul>
+      <li><span id="pizza">电邮: abc@gmail.com</span></li>
+      <li><span id="hamburger">微信：abcd1234</span></li>
+      <li><span id="telefon">电话：+60 123456789</span></li>
+      <li><span id="fax">传真：+60 123456789</span></li>
+    </ul>
+  </main>
+<footer>
+  <p id="footerText">© 2025 我的菜单网站</p>
+</footer>
+<script>
+// 初始为中文
+let isChinese = true;
+
+// 获取所有元素
+const elements = {
+  title: document.getElementById('title'),
+  home: document.getElementById('home'),
+  menu: document.getElementById('menu'),
+  about: document.getElementById('about'),
+  contact: document.getElementById('contact'),
+  description: document.getElementById('description'),
+  categoryTitle: document.getElementById('category-title'),
+  pizza: document.getElementById('pizza'),
+  hamburger: document.getElementById('hamburger'),
+  telefon: document.getElementById('telefon'),
+  fax: document.getElementById('fax'),
+  footerText: document.getElementById('footerText')
+};
+
+const content = {
+  zh: {
+    title: "我的网站",
+    home: "首页",
+    menu: "菜单",
+    about: "关于",
+    contact: "联系",
+    description: "你可以通过以下方式找到我们：",
+    categoryTitle: "联系我们",
+    pizza: "电邮: abc@gmail.com",
+    hamburger: "微信：abcd1234",
+    telefon: "电话:+60 123456789",
+    fax: "传真：+60 123456789",
+    footerText: "© 2025 我的菜单网站"
+  },
+  en: {
+    title: "My Website",
+    home: "Index",
+    menu: "Menu",
+    about: "About",
+    contact: "Contact",
+    description: "You can find us via:",
+    categoryTitle: "Contact us",
+    pizza: "Email: abc@gmail.com",
+    hamburger: "Wechat：abcd1234",
+    telefon: "Tel:+60 123456789",
+    fax: "Fax：+60 123456789",
+    footerText: "© 2025 My Menu Website"
+  }
+};
+
+function toggleLang() {
+  if (isChinese) {
+    // 切换到英文
+    elements.title.textContent = content.en.title;
+    elements.home.textContent = content.en.home;
+    elements.menu.textContent = content.en.menu;
+    elements.about.textContent = content.en.about;
+    elements.contact.textContent = content.en.contact;
+    elements.description.textContent = content.en.description;
+    elements.categoryTitle.textContent = content.en.categoryTitle;
+    elements.pizza.textContent = content.en.pizza;
+    elements.hamburger.textContent = content.en.hamburger;
+    elements.telefon.textContent = content.en.telefon;
+    elements.fax.textContent = content.en.fax;
+    elements.footerText.textContent = content.en.footerText;
+    isChinese = false;
+  } else {
+    // 切换到中文
+    elements.title.textContent = content.zh.title;
+    elements.home.textContent = content.zh.home;
+    elements.menu.textContent = content.zh.menu;
+    elements.about.textContent = content.zh.about;
+    elements.contact.textContent = content.zh.contact;
+    elements.description.textContent = content.zh.description;
+    elements.categoryTitle.textContent = content.zh.categoryTitle;
+    elements.pizza.textContent = content.zh.pizza;
+    elements.hamburger.textContent = content.zh.hamburger;
+    elements.telefon.textContent = content.zh.telefon;
+    elements.fax.textContent = content.zh.fax;
+    elements.footerText.textContent = content.zh.footerText;
+    isChinese = true;
+  }
+}
+</script>
+</body>
+</html>
